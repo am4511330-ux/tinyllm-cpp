@@ -1,0 +1,11 @@
+/build/
+/build-*/
+/.vs/
+/out/
+/data/
+/corpus.txt
+*.bin
+*.tok
+*.adam
+*.spv
+CMakeUserPresets.json
